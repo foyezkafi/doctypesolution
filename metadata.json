@@ -1,0 +1,6 @@
+{
+  "name": "DoTypeSolution",
+  "description": "High-end developer agency specializing in premium web experiences, full-stack solutions, and modern UI/UX design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
