@@ -25,7 +25,7 @@ export default function WhatWeOffer() {
 
   return (
     <section className="py-24 bg-slate-950 text-slate-300 border-b border-slate-900 transition-colors duration-300 relative overflow-hidden">
-      {/* Subtle background dynamic glow grids matching DoTypeSolutions visual standards */}
+      {/* Subtle background dynamic glow grids matching DocTypeSolutions visual standards */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-150 h-75 rounded-full bg-blue-500/5 blur-3xl pointer-events-none" />
       
       <div className="max-w-7xl mx-auto px-6 sm:px-12 relative z-10 text-center">

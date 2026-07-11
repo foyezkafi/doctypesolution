@@ -12,7 +12,7 @@ export default function Footer() {
     { label: "Services", target: "services" },
     { label: "About Us", target: "about" },
     { label: "Founder", target: "founder" },
-    { label: "Why DoType", target: "why-us" },
+    { label: "Why DocType", target: "why-us" },
     { label: "Tech Stack", target: "tech-stack" }
   ];
 
@@ -97,7 +97,7 @@ export default function Footer() {
         {/* Bottom Segment */}
         <div className="flex flex-col sm:flex-row justify-between items-center pt-8 border-t border-slate-900 gap-6 text-xs mt-4">
           <p className="text-slate-600 font-semibold text-center sm:text-left">
-            © {new Date().getFullYear()} DoTypeSolution. All rights reserved. Built with precision and type-safe systems.
+            © {new Date().getFullYear()} DocTypeSolution. All rights reserved. Built with precision and type-safe systems.
           </p>
 
           <div className="flex flex-wrap gap-4 items-center justify-center">

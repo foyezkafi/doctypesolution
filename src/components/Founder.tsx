@@ -41,7 +41,7 @@ export default function Founder() {
                 <div className="aspect-square w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-900 border border-slate-100 dark:border-slate-800 relative">
                   <img
                     src={person}
-                    alt="Foyez Kafi - Founder & CEO of DoTypeSolution"
+                    alt="Foyez Kafi - Founder & CEO of DocTypeSolution"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top hover:scale-[1.04] transition duration-500 ease-out"
                   />
@@ -98,7 +98,7 @@ export default function Founder() {
               </h2>
 
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed font-normal">
-                As the chief architect and driving visionary of DoTypeSolution, Foyez Kafi sets the standard for how high-performance software should be formulated. Combining extensive enterprise system design with an unyielding commitment to bulletproof type safety, he guides our engineering units to deliver platforms that run seamlessly under load.
+                As the chief architect and driving visionary of DocTypeSolution, Foyez Kafi sets the standard for how high-performance software should be formulated. Combining extensive enterprise system design with an unyielding commitment to bulletproof type safety, he guides our engineering units to deliver platforms that run seamlessly under load.
               </p>
             </div>
 
@@ -138,7 +138,7 @@ export default function Founder() {
             {/* Action Direct Channel Trigger */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
               <a
-                href="mailto:foyez8265@gmail.com?subject=Inquiry%20to%20DoTypeSolution&body=Hi%2520Foyez%2C%2520I%2520am%2520interested%2520in%2520building%2520a%2520web%2520experience%2520with%2520DoTypeSolution!"
+                href="mailto:foyez8265@gmail.com?subject=Inquiry%20to%20DocTypeSolution&body=Hi%2520Foyez%2C%2520I%2520am%2520interested%2520in%2520building%2520a%2520web%2520experience%2520with%2520DocTypeSolution!"
                 className="px-6 py-3.5 bg-[#0B4CF5] hover:bg-blue-600 text-white font-mono font-bold text-xs uppercase tracking-widest rounded-xl transition flex items-center gap-2 shadow-md shadow-blue-500/10 hover:shadow-lg hover:shadow-blue-500/20 cursor-pointer"
               >
                 <MessageSquare className="w-4 h-4" />

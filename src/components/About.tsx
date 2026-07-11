@@ -20,7 +20,7 @@ function handleUser(u) {
   return null;
 }`;
 
-  const cleanTS = `// 🟢 Safe, Clean DoType TypeScript
+  const cleanTS = `// 🟢 Safe, Clean DocType TypeScript
 interface Project {
   title: string;
   score: number;
@@ -59,7 +59,7 @@ export function fetchPremiumProjects(user: UserRecord): string[] {
             </h2>
 
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed font-normal">
-              DoTypeSolution is composed of seasoned, hyper-focused software architects. We do not provide cookie-cutter, low-quality frameworks. Instead, we formulate dedicated digital ecosystems—bridging high-fidelity user interfaces, secure high-throughput backends, and fully integrated custom SaaS controls.
+              DocTypeSolution is composed of seasoned, hyper-focused software architects. We do not provide cookie-cutter, low-quality frameworks. Instead, we formulate dedicated digital ecosystems—bridging high-fidelity user interfaces, secure high-throughput backends, and fully integrated custom SaaS controls.
             </p>
 
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">

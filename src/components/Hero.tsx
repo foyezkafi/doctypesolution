@@ -4,8 +4,8 @@ import { ArrowRight, Terminal, Sparkles, Code, Play, CheckCircle } from "lucide-
 export default function Hero() {
   const [typedCode, setTypedCode] = useState("");
   const [activeTab, setActiveTab] = useState("api.ts");
-  const fullCode = `// DoTypeSolution Web Agency API
-import { createEngine } from "dotype-core";
+  const fullCode = `// DocTypeSolution Web Agency API
+import { createEngine } from "doctype-core";
 
 const app = createEngine({
   framework: "React 19 / Vite",
@@ -14,7 +14,7 @@ const app = createEngine({
 });
 
 // Start building premium platforms
-app.deploy("https://dotypesolution.com", {
+app.deploy("https://doctypesolution.com", {
   speed: "99/100 Lighthouse",
   uxLevel: "Elite Grade",
   integrity: "High Fidelity"
@@ -73,7 +73,7 @@ console.log("🚀 Project Compiled Successfully!");`;
           </h1>
 
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-450 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed font-medium">
-            DoTypeSolution is an elite engineering agency. We formulate clean code architectures, premium glassmorphic UI designs, and blazing-fast performance indices into highly scalable custom web deployments.
+            DocTypeSolution is an elite engineering agency. We formulate clean code architectures, premium glassmorphic UI designs, and blazing-fast performance indices into highly scalable custom web deployments.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
@@ -83,7 +83,7 @@ console.log("🚀 Project Compiled Successfully!");`;
               rel="noopener noreferrer"
               className="w-full sm:w-auto py-3.5 px-7 rounded-xl font-bold text-sm text-white bg-linear-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 shadow-lg shadow-blue-500/25 dark:shadow-none hover:shadow-xl hover:shadow-blue-500/35 hover:scale-[1.02] active:scale-98 transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
             >
-              <span>Hire DoType Team</span>
+              <span>Hire DocType Team</span>
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>
@@ -161,7 +161,7 @@ console.log("🚀 Project Compiled Successfully!");`;
               ) : (
                 <div className="space-y-1.5 text-slate-400 text-[11px]">
                   <p className="text-blue-400">{"{"}</p>
-                  <p className="pl-4">"studio": <span className="text-emerald-400">"DoTypeSolution"</span>,</p>
+                  <p className="pl-4">"studio": <span className="text-emerald-400">"DocTypeSolution"</span>,</p>
                   <p className="pl-4">"tier": <span className="text-emerald-400">"High-End Developer Agency"</span>,</p>
                   <p className="pl-4">"velocity": <span className="text-yellow-400">"0.28 seconds hydration"</span>,</p>
                   <p className="pl-4">"cleanCodeArchitecture": <span className="text-indigo-400">true</span>,</p>
@@ -177,7 +177,7 @@ console.log("🚀 Project Compiled Successfully!");`;
             <div className="bg-slate-900 px-4 py-2.5 border-t border-slate-800 flex items-center justify-between text-[10px] text-slate-500 select-none">
               <span className="flex items-center gap-1">
                 <Terminal className="w-3.5 h-3.5 text-blue-500" />
-                <span>root@dotypesolution:~# compiled 0.28s</span>
+                <span>root@doctypesolution:~# compiled 0.28s</span>
               </span>
               <span className="text-emerald-400 flex items-center gap-1">
                 <CheckCircle className="w-3 h-3" />

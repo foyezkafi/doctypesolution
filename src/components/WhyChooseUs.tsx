@@ -27,7 +27,7 @@ export default function WhyChooseUs() {
 
   // State for accessibility contrast tester
   const colorSchemes = [
-    { name: "DoType Elite-contrast", bg: "#030712", text: "#FFFFFF", ratio: "21.0 : 1", score: "AAA (Excellent)" },
+    { name: "DocType Elite-contrast", bg: "#030712", text: "#FFFFFF", ratio: "21.0 : 1", score: "AAA (Excellent)" },
     { name: "Blue Glow Accessible", bg: "#001B6B", text: "#63E2FF", ratio: "7.4 : 1", score: "AAA (Excellent)" },
     { name: "Muted Secondary Link", bg: "#FFFFFF", text: "#4B5563", ratio: "4.5 : 1", score: "AA (Accessible)" },
     { name: "Faded Warning Mockup", bg: "#FEF3C7", text: "#F59E0B", ratio: "2.1 : 1", score: "FAIL (Inaccessible)" }
@@ -79,7 +79,7 @@ export default function WhyChooseUs() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">
-            Why Choose DoTypeSolution
+            Why Choose DocTypeSolution
           </h2>
           
           <p className="text-sm text-slate-500 dark:text-slate-405">
@@ -326,7 +326,7 @@ export default function WhyChooseUs() {
                     style={{ backgroundColor: selectedScheme.bg, color: selectedScheme.text, borderColor: selectedScheme.score.includes("FAIL") ? "#EF4444" : "rgba(229, 231, 235, 0.15)" }}
                   >
                     <p className="text-sm font-bold tracking-tight">
-                      This is a live layout sample reading DoType variables
+                      This is a live layout sample reading DocType variables
                     </p>
                     <p className="text-[10px] font-mono opacity-80 mt-1">
                       Computed ratio: {selectedScheme.ratio} // Score: {selectedScheme.score}
@@ -352,7 +352,7 @@ export default function WhyChooseUs() {
             {/* Static segment description summarizing selected tab */}
             <div className="pt-6 border-t border-slate-150 dark:border-slate-850 mt-6 text-left flex items-center justify-between">
               <div>
-                <p className="text-[10px] text-slate-400 uppercase font-bold font-mono">DoType standard promise</p>
+                <p className="text-[10px] text-slate-400 uppercase font-bold font-mono">DocType standard promise</p>
                 <p className="text-xs text-slate-805 dark:text-slate-300 font-bold mt-0.5">
                   ✓ Verified: {currentTabDetails.title} is strictly checked across operations.
                 </p>

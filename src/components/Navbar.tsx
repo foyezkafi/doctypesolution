@@ -26,7 +26,7 @@ export default function Navbar() {
     { label: "Services", target: "services" },
     { label: "About Us", target: "about" },
     { label: "Founder", target: "founder" },
-    { label: "Why DoType", target: "why-us" },
+    { label: "Why DocType", target: "why-us" },
     { label: "Tech Stack", target: "tech-stack" }
   ];
 
